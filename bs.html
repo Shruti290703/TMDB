@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMDb</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bs style.css">
+</head>
+
+<body>
+    <div class="main-page-container ">
+        <div class="main-navbar">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+
+                    <a class="navbar-brand text-light " href="#">TMDb</a>
+                    <button class="navbar-toggler text-light" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#"></a>
+                            </li>
+                            <li class="nav-item dropdown ">
+                                <a class="nav-link dropdown-toggle text-light" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Movies
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Popular</a></li>
+                                    <li><a class="dropdown-item" href="#">Upcoming</a></li>
+                                    <li><a class="dropdown-item" href="#">Top Rated</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-light" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    TvShow
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Popular</a></li>
+                                    <li><a class="dropdown-item" href="#">On Tv</a></li>
+                                    <li><a class="dropdown-item" href="#">Airing Today </a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-light" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    People
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Popular</a></li>
+                                    <li><a class="dropdown-item" href="#"></a></li>
+
+                                    <li><a class="dropdown-item" href="#"></a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-light" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    More
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Discussions</a></li>
+                                    <li><a class="dropdown-item" href="#">Leaderboard</a></li>
+                                    <li><a class="dropdown-item" href="#">Support</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <div>
+                            <div>
+                                <form class="d-flex" role="search">
+                                    <input class="form-control me-2" type="search" placeholder="Search"
+                                        aria-label="Search" />
+                                    <button class="btn btn-outline-secondary" type="submit">Search</button>
+                                </form ></div>
+            </nav>
+         </div>
+        <div class="search-bar container d-flex gap-2 align-items-center">
+                <i class="fa fa-search"></i>
+                <input class="form-control border-0" type="text" placeholder="Search for a movie, tv show, person......">
+            </div>
+            <div class="home-header h-100 d-flex align-items-center text-bg-dark p-5">
+                <div class="header-container container  ">
+                    <h1 class="header-title mb-3 fw-bolder ">Welcome.</h1>
+                    <h4 class="header-subtitle mb-5 fw-bolder">Millions of movies, TV shows and people to discover. Explore now.</h4>
+                    <div class="d-flex align-items-center">
+                        <input type="text" class="form-control header-input rounded-pill" placeholder="Search for a movie, tv show, person......">
+                        <button class="rounded-pill btn btn-primary search-btn" type="submit" value="search">Search</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cards-container">
+                <div class="container">
+                    <h2>🔥Trending</h2>
+                    <div class="row">
+                        <div class="col-3">
+                            <div class="card">
+                                <img src="./Image/download(9).avif" class="card-img-top rounded-3" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Movie Title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="card">
+                                <img src="./Image/download(8).avif" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Movie Title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="card">
+                                <img src="./Image/download(6).webp" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Movie Title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-3">
+                            <div class="card">
+                                <img src="./Image/download(11).jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <h5 class="card-title">Movie Title</h5>
+                                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                    <a href="#" class="btn btn-primary">View Details</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+            
+         
+
+
+
+        <script src="bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
